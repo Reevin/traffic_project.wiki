@@ -11,3 +11,9 @@ Welcome to the traffic_project wiki!
 
 4. Week 4
 - On further analysis of the Louisville data I acquired, I found that I won't be able to use it for this project.  The file I found is a list of all traffic accidents, the location and the accident type, but there is no timestamp for them.  So a week to week or month level report won't be possible.  The biggest thing I've discovered is that you likely can't always do what you want until you get an idea of what data you'll get to work with.  My summary from the DoT is far more useful.
+
+5. Week 5
+- Flask is running and displaying a rough draft of the graph and presentation display.  It went smoother than I thought.
+
+6. Week 6
+- Stumped on getting styling to display through Flask.  Might do direct styling for now just to finish.  I find that presenting data seems to be real simple, and I imagine the hard part will be finding and manipulating said data.
