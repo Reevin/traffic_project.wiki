@@ -17,3 +17,6 @@ Welcome to the traffic_project wiki!
 
 6. Week 6
 - Stumped on getting styling to display through Flask.  Might do direct styling for now just to finish.  I find that presenting data seems to be real simple, and I imagine the hard part will be finding and manipulating said data.
+
+7. Week 7
+- I'm finally at a point where I'm ready to turn in, it felt simple at first but I'm satisfied with what I've accomplished.  In fact as I have a few more days left before turning in I discovered that my original discovery of there being no time stamp in the Jefferson County Data was incorrect.  Seeing as how now I have a timeline I can use to graph I intend to use my last few days before completing the project to put together a report on that data.
