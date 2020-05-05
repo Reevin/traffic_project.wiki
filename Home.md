@@ -20,3 +20,6 @@ Welcome to the traffic_project wiki!
 
 7. Week 7
 - I'm finally at a point where I'm ready to turn in, it felt simple at first but I'm satisfied with what I've accomplished.  In fact as I have a few more days left before turning in I discovered that my original discovery of there being no time stamp in the Jefferson County Data was incorrect.  Seeing as how now I have a timeline I can use to graph I intend to use my last few days before completing the project to put together a report on that data.
+
+8. Week 8
+- I would have turned in two days ago but I was happy to realize I missed something with my first dataset.  There was in fact timestamps I could work with to make a graph.  So I worked on it two days to get a report and was happy to include it on my presentation.  I am going to test the project with my laptop to make sure it can be run on another persons system and then turn in.
